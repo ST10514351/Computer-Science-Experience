@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -27,6 +28,10 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        //Declaring the list of fun facts for the toast
+        val funFacts = listOf("Strong social relationships are linked to a longer life", "Small daily interactions contribute to higher happiness levels","Humans are biologically wired to be socially connected","Positive social interactions greatly contribute to reduced stress levels","Social isolation increases the risk of premature death")
+
 
         //Initializing buttons and text outputs
 
@@ -54,6 +59,7 @@ class MainActivity : AppCompatActivity() {
 
         genResponse.setOnClickListener {
             genInteraction()
+            Toast.makeText(this, "\uD83D\uDCA1Social Tip: ${funFacts.random()}",Toast.LENGTH_LONG).show()
         }
 
     }
