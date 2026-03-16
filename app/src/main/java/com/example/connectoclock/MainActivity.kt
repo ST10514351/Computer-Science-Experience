@@ -12,7 +12,7 @@ import kotlin.system.exitProcess
 
 class MainActivity : AppCompatActivity() {
 
-    //Declaring main functions for Input and Output
+    //Declaring main variables for Input and Output
 
     private var timeInput: EditText? = null
     private var responseTxt: TextView? = null
@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
 
 
         //Creating Clear and Exit button functionality
-        
+
         btnClear.setOnClickListener {
             timeInput?.text?.clear()
             responseTxt?.text = ""
@@ -50,6 +50,56 @@ class MainActivity : AppCompatActivity() {
             exitProcess(status = 1)
         }
 
+        //Tying the main logic function to the genResponse button
 
+        genResponse.setOnClickListener {
+            genInteraction()
+        }
+
+    }
+    private fun genInteraction() {
+        val enteredTime = timeInput?.text.toString().trim().lowercase()
+        val Inspiration = when (enteredTime) {
+            "morning" -> listOf(
+                "Send a good morning text to a friend or family member",
+                "Send a short voice note to a loved one wishing them a good day",
+                "Engage in a call with someone during your morning commute",
+                "Greet your neighbours!"
+            ).random()
+
+            "mid-morning" -> listOf(
+                "Share a coffee with a colleague",
+                "Engage in the family group chat",
+                "Reply to any overnight story update on your friend's social media"
+            ).random()
+
+            "afternoon" -> listOf(
+                "FaceTime a friend during lunch",
+                "Catch-up with a friend in between meetings",
+                "Ask someone; Whats one good thing that happened today?"
+            ).random()
+
+            "afternoon snack time" -> listOf(
+                "Snap a quick selfie during snack time for a close friend",
+                "Share a positive quote with someone",
+                "Tell someone they're on your mind"
+            ).random()
+
+            "dinner" -> listOf(
+                "Call a friend while preparing dinner",
+                "Give words of affirmation to someone close to you",
+                "Lighten up the mood of your delivery driver",
+                "Make a plate for your neighbours"
+            ).random()
+
+            "after dinner" -> listOf(
+                "Send a goodnight text to 5 people in your life",
+                "Ask someone close to you what was the best part of their day"
+            ).random()
+
+            else ->
+                "Enter a valid time please, either Morning, Mid-Morning, Afternoon, Afternoon Snack Time, Dinner, or After Dinner"
+        }
+        responseTxt?.text = Inspiration
     }
 }
