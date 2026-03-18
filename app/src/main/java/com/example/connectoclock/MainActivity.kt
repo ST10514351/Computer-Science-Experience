@@ -63,6 +63,7 @@ class MainActivity : AppCompatActivity() {
         }
 
     }
+        //Main function which handles all of the logic
     private fun genInteraction() {
         val enteredTime = timeInput?.text.toString().trim().lowercase()
         val Inspiration = when (enteredTime) {
