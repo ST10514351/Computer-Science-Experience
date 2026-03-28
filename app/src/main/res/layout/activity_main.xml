@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background=""
     tools:context=".MainActivity">
 
     <TextView
@@ -29,16 +30,18 @@
         android:id="@+id/timeInput"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:drawableStart="@drawable/sun_icon"
+        android:drawablePadding="26dp"
         android:ems="10"
         android:hint="Time of Day"
         android:inputType="text"
-        android:textAlignment="center"
+        android:textAlignment="inherit"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.497"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.424" />
+        app:layout_constraintVertical_bias="0.425" />
 
     <Button
         android:id="@+id/genResponse"
@@ -57,7 +60,7 @@
         android:id="@+id/responseTxt"
         android:layout_width="288dp"
         android:layout_height="96dp"
-        android:hint="Inpiration appears here"
+        android:hint="Inspiration appears here"
         android:textAlignment="center"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
