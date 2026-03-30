@@ -1,3 +1,19 @@
+/*
+* Project: IMAD A1 (Connect o' Clock)
+* Student Name: Kamohelo Morebodi
+* Student Number: ST10514351
+* Code Attribution and References:
+* The logic for variable initializations was adapted from Garanganga (2026).
+* Reference List:
+* Android Developers. n.d. Toast Overview. Available at: https://developer.android.com/guide/topics/ui/notifiers/toasts [Accessed 11 March 2026]
+* Geekforgeeks, 2025. How to Add Image to Drawable Folder in Android Studio? [online] Available at: https://www.geeksforgeeks.org/android/how-to-add-image-to-drawable-folder-in-android-studio/ [Accessed 23 March 2026]
+* Geekforgeeks, 2025. Splash Screens in Android. [online] Available at: https://www.geeksforgeeks.org/android/splash-screen-in-android/ [Accessed 15 March 2026]
+* Geekforgeeks, 2025. Toasts for Android Studio [online] Available at: https://www.geeksforgeeks.org/android/toasts-android-studio/ [Accessed 11 March 2026]
+* Home and Learn. Add Images to Your Android Project. [online] Available at: https://www.homeandlearn.co.uk/android/adding_images_to_android.html [Accessed 22 March 2026]
+* News In Health, 2017. Do Social Ties Affect Our Health? [online] Available at: https://newsinhealth.nih.gov/2017/02/do-social-ties-affect-our-health [Accessed 16 March 2026]
+* OpenAI.(2023), ChatGPT[Large Language model] https://chat.openai.com/
+* The Independent Institute of Education, 2026. Introduction to Mobile Application Development [IMAD 5112]. nt. Available at: https://mystudies.iie.edu.za/content/enforced/69879-IMAD5112_2026_FT_HMAW0501_EMGPSD_Term1_GR03/Readme%20Template.txt [Accessed 28 March 2026] • Garanganga Kincade , GK • Sookha Jessel, SJ • README document Template • 5112 • Introduction to Mobile Application Development • [online via internal Virtual Learning Environment]
+*/
 package com.example.connectoclock
 
 import android.os.Bundle
@@ -30,7 +46,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         //Declaring the list of fun facts for the toast
-        val funFacts = listOf("Strong social relationships are linked to a longer life", "Small daily interactions contribute to higher happiness levels","Humans are biologically wired to be socially connected","Positive social interactions greatly contribute to reduced stress levels","Social isolation increases the risk of premature death")
+        val funFacts = listOf("Strong social relationships are linked to a longer life", "Small daily interactions contribute to higher happiness levels","Humans are biologically wired to be socially connected","Positive social interactions greatly contribute to reduced stress levels","Social isolation increases the risk of premature death") //(News In Health, 2017)
 
 
         //Initializing buttons and text outputs
@@ -59,7 +75,7 @@ class MainActivity : AppCompatActivity() {
 
         genResponse.setOnClickListener {
             genInteraction()
-            Toast.makeText(this, "\uD83D\uDCA1Social Tip: ${funFacts.random()}",Toast.LENGTH_LONG).show()
+            Toast.makeText(this, "\uD83D\uDCA1Social Tip: ${funFacts.random()}",Toast.LENGTH_LONG).show() //GeekforGeeks (2025)
         }
 
     }
